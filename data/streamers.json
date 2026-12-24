@@ -1,0 +1,726 @@
+{
+  "updated": "2026-12-24T10:26:44.466Z",
+  "creators": [
+    {
+      "id": "kaicenat",
+      "plat": "twitch",
+      "name": "KaiCenat",
+      "handle": "kaicenat",
+      "game": "",
+      "color": "#7c3aed",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/bf6a04cf-3f44-4986-8eed-5c36bfad542b-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/kaicenat",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "🎅🏽THROWING THE BIGGEST CHRISTMAS PARTY EVER🎅🏽DAY 6/7🎅🏽",
+          "url": "https://www.twitch.tv/videos/2967135881",
+          "date": "2026-12-23",
+          "views": 1326894
+        },
+        {
+          "title": "🎁BUYING MY VIEWERS GIFTS🎁CLICK HERE🎁DAY 5/7🎁",
+          "url": "https://www.twitch.tv/videos/2966107028",
+          "date": "2026-12-22",
+          "views": 1222194
+        },
+        {
+          "title": "🍔EXTREME DOUG DOUG CHALLENGE🍔CLICK HERE🍔DAY 4/7🍔",
+          "url": "https://www.twitch.tv/videos/2965099067",
+          "date": "2026-12-21",
+          "views": 1189920
+        },
+        {
+          "title": "🧑🏾‍🍳CHRISTMAS COOK OFF🧑🏾‍🍳CLICK HERE🧑🏾‍🍳DAY3/7",
+          "url": "https://www.twitch.tv/videos/2964358650",
+          "date": "2026-12-20",
+          "views": 1375120
+        },
+        {
+          "title": "🎁BEAUTIFUL SATURDAY🎁CLICK HERE🎁DAY 2/7🎁",
+          "url": "https://www.twitch.tv/videos/2963591977",
+          "date": "2026-12-20",
+          "views": 1182756
+        }
+      ]
+    },
+    {
+      "id": "pokimane",
+      "plat": "twitch",
+      "name": "pokimane",
+      "handle": "pokimane",
+      "game": "",
+      "color": "#7c3aed",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/912232e8-9e53-4fb7-aac4-14aed07869ca-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/pokimane",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "HELLO <3 !! nice people only :)",
+          "url": "https://www.twitch.tv/videos/2936430732",
+          "date": "2026-11-21",
+          "views": 157103
+        },
+        {
+          "title": "🌹 hello!!! (but in 4k) updates, trying new doja cat drink, shopping, & more !!",
+          "url": "https://www.twitch.tv/videos/2926037201",
+          "date": "2026-11-11",
+          "views": 207878
+        },
+        {
+          "title": "lazy sunday ~ testing new camera, feeling sick but wanted to say hi :)",
+          "url": "https://www.twitch.tv/videos/2923339911",
+          "date": "2026-11-08",
+          "views": 307777
+        },
+        {
+          "title": "VISITING ALVEUS ANIMAL SANCTUARY 🕊️🦊🐷🦍🐎 MATCHING DONATIONS UP TO 5K :)",
+          "url": "https://www.twitch.tv/videos/2918601514",
+          "date": "2026-11-03",
+          "views": 281443
+        },
+        {
+          "title": "(SUPER short stream) hi my loves ✨🌸 ｡◕ ‿ ◕｡",
+          "url": "https://www.twitch.tv/videos/2916976713",
+          "date": "2026-11-01",
+          "views": 125616
+        }
+      ]
+    },
+    {
+      "id": "gaules",
+      "plat": "twitch",
+      "name": "Gaules",
+      "handle": "gaules",
+      "game": "Counter-Strike",
+      "color": "#ff4fd8",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/ea0fe422-84bd-4aee-9d10-fd4b0b3a7054-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/gaules",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": true,
+      "liveTitle": "RERUN: BRASIL NO IEM RIO DE 2022 - !socio - Siga @Gaules nas redes sociais!",
+      "latest": [
+        {
+          "title": "RERUN: BRASIL NO IEM RIO DE 2022 - !socio - Siga @Gaules nas redes sociais!",
+          "url": "https://www.twitch.tv/videos/2967429704",
+          "date": "2026-12-24",
+          "views": 2
+        },
+        {
+          "title": "LOBBY DO ALASTRO!! NATAL TA CHEGANDO!! VEM SER FELIZ!! - Siga @Gaules nas redes sociais!",
+          "url": "https://www.twitch.tv/videos/2966773699",
+          "date": "2026-12-23",
+          "views": 21072
+        },
+        {
+          "title": "VEM SER FELIZ LIVE DAS FÉRIAS - Siga @Gaules nas redes sociais!",
+          "url": "https://www.twitch.tv/videos/2965836687",
+          "date": "2026-12-22",
+          "views": 27321
+        },
+        {
+          "title": "RERUN: Partidas Históricas! - Siga @Gaules nas redes sociais!",
+          "url": "https://www.twitch.tv/videos/2965679315",
+          "date": "2026-12-22",
+          "views": 6666
+        },
+        {
+          "title": "RERUN: Partidas Históricas! - Siga @Gaules nas redes sociais!",
+          "url": "https://www.twitch.tv/videos/2964048952",
+          "date": "2026-12-20",
+          "views": 41119
+        }
+      ]
+    },
+    {
+      "id": "ninja",
+      "plat": "twitch",
+      "name": "Ninja",
+      "handle": "ninja",
+      "game": "",
+      "color": "#3b82f6",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/90d40495-f467-4911-9035-72d8d10a49c5-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/ninja",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "BLEV BROS SPORTS SHOW WEEK 14 RECAP | MERRY CHRISTMAS AND HAPPY HOLIDAYS",
+          "url": "https://www.twitch.tv/videos/2960670556",
+          "date": "2026-12-16",
+          "views": 34595
+        },
+        {
+          "title": "BLEV BROS SPORTS SHOW WEEK 13 RECAP / THURSDAY NIGHT WATCH PARTY (kind of)",
+          "url": "https://www.twitch.tv/videos/2955258476",
+          "date": "2026-12-11",
+          "views": 28337
+        },
+        {
+          "title": "BLEV BROS SPORTS SHOW WEEK 12 RECAP",
+          "url": "https://www.twitch.tv/videos/2949864829",
+          "date": "2026-12-05",
+          "views": 49365
+        },
+        {
+          "title": "BLEV BROS SPORTS SHOW WEEK 11 RECAP | GO LIONS | PRAYERS FOR JACK CAMPBELL (No I am not playing GTA VI)",
+          "url": "https://www.twitch.tv/videos/2940421137",
+          "date": "2026-11-25",
+          "views": 46109
+        },
+        {
+          "title": "BLEV BROS SPORTS SHOW WEEK 9 RECAP | GO LIONS | PRAYERS FOR JACK CAMPBELL (No I am not playing GTA VI)",
+          "url": "https://www.twitch.tv/videos/2936090971",
+          "date": "2026-11-21",
+          "views": 46310
+        }
+      ]
+    },
+    {
+      "id": "auronplay",
+      "plat": "twitch",
+      "name": "auronplay",
+      "handle": "auronplay",
+      "game": "",
+      "color": "#22c55e",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/1165c917-6c34-4179-8d24-8667f59eb179-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/auronplay",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "STREAM DE GIRLS 💅 ENSEÑANDO A FABIANA A JUGAR FORTNITE ✨#EpicPartner #Fortnite #Publi",
+          "url": "https://www.twitch.tv/videos/2964084926",
+          "date": "2026-12-20",
+          "views": 393161
+        },
+        {
+          "title": "❤️‍🩹 SANATORIO CON CAROLA #4 ❤️‍🩹 HOY SÍ TENEMOS QUE PASÁRNOSLO",
+          "url": "https://www.twitch.tv/videos/2961313837",
+          "date": "2026-12-17",
+          "views": 296083
+        },
+        {
+          "title": "❤️‍🩹 SANATORIO CON CAROLA #3 ❤️‍🩹 ¿se viene sorpresa hoy?",
+          "url": "https://www.twitch.tv/videos/2960434744",
+          "date": "2026-12-16",
+          "views": 381996
+        },
+        {
+          "title": "❤️‍🩹 EL SANATORIO #2 ❤️‍🩹 CON CAROLA Y MARIA",
+          "url": "https://www.twitch.tv/videos/2959527728",
+          "date": "2026-12-15",
+          "views": 406207
+        },
+        {
+          "title": "❤️‍🩹 EL SANATORIO #1 ❤️‍🩹 CON UN VIKINGO NÓRDICO MUY GUAPO. Fabiana muertaza de época",
+          "url": "https://www.twitch.tv/videos/2958624248",
+          "date": "2026-12-14",
+          "views": 557109
+        }
+      ]
+    },
+    {
+      "id": "shroud",
+      "plat": "twitch",
+      "name": "shroud",
+      "handle": "shroud",
+      "game": "",
+      "color": "#ff4fd8",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/c754eebf-745b-4e0a-814a-10bcaecaabbc-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/shroud",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "trying to master the art of forknife first person mode...",
+          "url": "https://www.twitch.tv/videos/2962393040",
+          "date": "2026-12-18",
+          "views": 303579
+        },
+        {
+          "title": "dont ask.. haven't played a FPS in 2+months.. this now has an  FPS mode  what am i doing here",
+          "url": "https://www.twitch.tv/videos/2961366086",
+          "date": "2026-12-17",
+          "views": 135498
+        },
+        {
+          "title": "[DROPS+2GIFTS=PETTHING] CYCLONE BUFFED BUT IM STILL  POOR>... GG....G",
+          "url": "https://www.twitch.tv/videos/2960517530",
+          "date": "2026-12-16",
+          "views": 104033
+        },
+        {
+          "title": "[DROPS+2GIFTS=LEWT] TESTING RANDOM DUELIST SKILLS I GUESS",
+          "url": "https://www.twitch.tv/videos/2958742009",
+          "date": "2026-12-14",
+          "views": 151388
+        },
+        {
+          "title": "[DROPS+2GIFTS=LEWT] I FINISH CAMPAIGN AS DUELIST MAPS HERE I COME??? IDK",
+          "url": "https://www.twitch.tv/videos/2956820670",
+          "date": "2026-12-12",
+          "views": 162934
+        }
+      ]
+    },
+    {
+      "id": "timthetatman",
+      "plat": "twitch",
+      "name": "TimTheTatman",
+      "handle": "timthetatman",
+      "game": "",
+      "color": "#3b82f6",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/7dcd89d5-6700-4b05-b9c9-c7dac61c32db-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/timthetatman",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "LAST STREAM BEFORE CHRISTMAS",
+          "url": "https://www.twitch.tv/videos/2966828523",
+          "date": "2026-12-23",
+          "views": 109684
+        },
+        {
+          "title": "HELLO THIS IS A STREAM TITLE",
+          "url": "https://www.twitch.tv/videos/2965937154",
+          "date": "2026-12-22",
+          "views": 116135
+        },
+        {
+          "title": "THE DALLAS COWBOYS ARE THE BEST TEAM IN THE NFL (THIS IS NOT CLICKBAIT)",
+          "url": "https://www.twitch.tv/videos/2965030862",
+          "date": "2026-12-21",
+          "views": 128943
+        },
+        {
+          "title": "FORTNITE FIRST PERSON BATTLE ROYALE GRIND",
+          "url": "https://www.twitch.tv/videos/2962112970",
+          "date": "2026-12-18",
+          "views": 116988
+        },
+        {
+          "title": "😂👌I'M GOOD BRO🔥💯AVENGERS DOOMSDAY FORTNITE IS HERE",
+          "url": "https://www.twitch.tv/videos/2961314341",
+          "date": "2026-12-17",
+          "views": 160614
+        }
+      ]
+    },
+    {
+      "id": "ibai",
+      "plat": "twitch",
+      "name": "ibai",
+      "handle": "ibai",
+      "game": "",
+      "color": "#e91916",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/574228be-01ef-4eab-bc0e-a4f6b68bedba-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/ibai",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "MKOI vs T1 | MKOI vs KC | MKOI vs G2 | NUEVOS FICHAJES | NUEVOS EQUIPOS | JUEGA FAKER",
+          "url": "https://www.twitch.tv/videos/2949860512",
+          "date": "2026-12-05",
+          "views": 637531
+        },
+        {
+          "title": "MOVISTAR KOI 2027 | ANUNCIO NUEVO EQUIPO LEC | ANUNCIO NUEVO JUEGO EN KOI | NUEVA CAMISETA | RENOVACIONES | LO CONTAMOS TODO",
+          "url": "https://www.twitch.tv/videos/2946314423",
+          "date": "2026-12-01",
+          "views": 334600
+        },
+        {
+          "title": "GRAN FINAL DE WORLDS | GENG vs BLG | EL PARTIDO DEL AÑO | #WORLDS2026",
+          "url": "https://www.twitch.tv/videos/2928776581",
+          "date": "2026-11-14",
+          "views": 1203591
+        },
+        {
+          "title": "#WORLDS 2026 | T1 vs BLG | SEMIFINALES | TODO O NADA PARA FAKER | HAZLO | TRAELA A CASA",
+          "url": "https://www.twitch.tv/videos/2923514362",
+          "date": "2026-11-08",
+          "views": 766379
+        },
+        {
+          "title": "#WORLDS2026 | GENG vs IG | SEMIFINALES | CHOVY EN BUSCA DE SU PRIMERA FINAL | HISTORIA DEL LOL",
+          "url": "https://www.twitch.tv/videos/2922521276",
+          "date": "2026-11-07",
+          "views": 405315
+        }
+      ]
+    },
+    {
+      "id": "tfue",
+      "plat": "twitch",
+      "name": "Tfue",
+      "handle": "tfue",
+      "game": "",
+      "color": "#7c3aed",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/f65f290a-d37e-4c33-bc74-de6049eddf55-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/tfue",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "Jail Time 539 Years",
+          "url": "https://www.twitch.tv/videos/2966509794",
+          "date": "2026-12-23",
+          "views": 728165
+        },
+        {
+          "title": "Jail Time 539 Years",
+          "url": "https://www.twitch.tv/videos/2965236659",
+          "date": "2026-12-21",
+          "views": 826893
+        },
+        {
+          "title": "Hosting $100,000 Zero Build Tournament!!!",
+          "url": "https://www.twitch.tv/videos/2964126946",
+          "date": "2026-12-20",
+          "views": 900734
+        },
+        {
+          "title": "ICON SKIN REVEAL!!!!",
+          "url": "https://www.twitch.tv/videos/2963323793",
+          "date": "2026-12-19",
+          "views": 651314
+        },
+        {
+          "title": "ICON SKIN?!? WIPE HYPE?!?!",
+          "url": "https://www.twitch.tv/videos/2962210678",
+          "date": "2026-12-18",
+          "views": 665144
+        }
+      ]
+    },
+    {
+      "id": "riotgames",
+      "plat": "twitch",
+      "name": "Riot Games",
+      "handle": "riotgames",
+      "game": "",
+      "color": "#22c55e",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/35b02a12-d516-499e-90f8-7899f136fa18-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/riotgames",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "GEN vs BLG | WORLDS 2026 | Finals",
+          "url": "https://www.twitch.tv/videos/2928653119",
+          "date": "2026-11-14",
+          "views": 3093928
+        },
+        {
+          "title": "T1 vs BLG | WORLDS 2026 | Semis Day 2",
+          "url": "https://www.twitch.tv/videos/2923478933",
+          "date": "2026-11-08",
+          "views": 1022891
+        },
+        {
+          "title": "GEN vs IG | WORLDS 2026 | Semis Day 1",
+          "url": "https://www.twitch.tv/videos/2922475029",
+          "date": "2026-11-07",
+          "views": 597972
+        },
+        {
+          "title": "T1 vs KC | WORLDS 2026 | Quarters Day 4",
+          "url": "https://www.twitch.tv/videos/2921448688",
+          "date": "2026-11-06",
+          "views": 840009
+        },
+        {
+          "title": "DK vs BLG | WORLDS 2026 | Quarters Day 3",
+          "url": "https://www.twitch.tv/videos/2920529148",
+          "date": "2026-11-05",
+          "views": 487092
+        }
+      ]
+    },
+    {
+      "id": "summit1g",
+      "plat": "twitch",
+      "name": "summit1g",
+      "handle": "summit1g",
+      "game": "World of Warcraft",
+      "color": "#22c55e",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/99aa4739-21d6-40af-86ae-4b4d3457fce4-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/summit1g",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": true,
+      "liveTitle": "chillin - !journey for %10 off - !starforge @StarforgeSystems",
+      "latest": [
+        {
+          "title": "chillin - !journey for %10 off - !starforge @StarforgeSystems",
+          "url": "https://www.twitch.tv/videos/2967195201",
+          "date": "2026-12-23",
+          "views": 1686
+        },
+        {
+          "title": "solo chillin - !journey for %10 off - !starforge @StarforgeSystems",
+          "url": "https://www.twitch.tv/videos/2966178092",
+          "date": "2026-12-22",
+          "views": 242393
+        },
+        {
+          "title": "rob run noob chillin. - !journey for %10 off - !starforge @StarforgeSystems",
+          "url": "https://www.twitch.tv/videos/2965291690",
+          "date": "2026-12-21",
+          "views": 236650
+        },
+        {
+          "title": "rob run chillin. barrows10 later. - !journey for %10 off - !starforge @StarforgeSystems",
+          "url": "https://www.twitch.tv/videos/2964508593",
+          "date": "2026-12-21",
+          "views": 221610
+        },
+        {
+          "title": "HYJAL20 NOW 8/13. 60 rogue wow chillin - !journey for %10 off - !starforge @StarforgeSystems",
+          "url": "https://www.twitch.tv/videos/2963300803",
+          "date": "2026-12-19",
+          "views": 326074
+        }
+      ]
+    },
+    {
+      "id": "lirik",
+      "plat": "twitch",
+      "name": "LIRIK",
+      "handle": "lirik",
+      "game": "",
+      "color": "#ef4444",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/38e925fc-0b07-4e1e-82e2-6639e01344f3-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/lirik",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "NEXT STREAM WEDNESDAY",
+          "url": "https://www.twitch.tv/videos/2966887229",
+          "date": "2026-12-23",
+          "views": 187040
+        },
+        {
+          "title": "Pogging",
+          "url": "https://www.twitch.tv/videos/2965963307",
+          "date": "2026-12-22",
+          "views": 209783
+        },
+        {
+          "title": "Gaming and things",
+          "url": "https://www.twitch.tv/videos/2965044712",
+          "date": "2026-12-21",
+          "views": 197564
+        },
+        {
+          "title": "SUB SUNDAY NO AI PURE FINGER TYPING PURE HUMAN GAMING HERE WE GO NO OVERLORD NO SANTA CLAUDE NO NOTHING NOT HING BUT REALLLLLL EDITIONNNNNNN",
+          "url": "https://www.twitch.tv/videos/2964146464",
+          "date": "2026-12-20",
+          "views": 239771
+        },
+        {
+          "title": "NEXT STREAM SATURDAY",
+          "url": "https://www.twitch.tv/videos/2963196351",
+          "date": "2026-12-19",
+          "views": 198056
+        }
+      ]
+    },
+    {
+      "id": "sykkuno",
+      "plat": "twitch",
+      "name": "Sykkuno",
+      "handle": "sykkuno",
+      "game": "",
+      "color": "#f59e0b",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/feea7bcc-6e6c-489d-9a58-20058fc8be7a-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/sykkuno",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "CYPRESS 2.0 IS HERE",
+          "url": "https://www.twitch.tv/videos/2966993116",
+          "date": "2026-12-23",
+          "views": 21104
+        },
+        {
+          "title": "chillin day",
+          "url": "https://www.twitch.tv/videos/2965976562",
+          "date": "2026-12-22",
+          "views": 26450
+        },
+        {
+          "title": "HAPPY MONDAY!!",
+          "url": "https://www.twitch.tv/videos/2965166045",
+          "date": "2026-12-21",
+          "views": 19761
+        },
+        {
+          "title": "chill sunday vibin",
+          "url": "https://www.twitch.tv/videos/2964352911",
+          "date": "2026-12-20",
+          "views": 27435
+        },
+        {
+          "title": "YUNO IS DOWN BAD",
+          "url": "https://www.twitch.tv/videos/2963299123",
+          "date": "2026-12-19",
+          "views": 22107
+        }
+      ]
+    },
+    {
+      "id": "hasanabi",
+      "plat": "twitch",
+      "name": "HasanAbi",
+      "handle": "hasanabi",
+      "game": "",
+      "color": "#ff4fd8",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/0347a9aa-e396-49a5-b0f1-31261704bab8-profile_image-300x300.jpeg",
+      "url": "https://www.twitch.tv/hasanabi",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "2026 BESTS AND WORSTS🗽US ISRAEL RELATIONS🗽ANTHROPIC IS RUN BY AI? (HYPE)🗽CHUDWATCH🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+          "url": "https://www.twitch.tv/videos/2967020400",
+          "date": "2026-12-23",
+          "views": 310103
+        },
+        {
+          "title": "🗽GADI EISENKOT IN US🗽ISRL PROTESTS🗽CHUDWATCH🗽AI🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+          "url": "https://www.twitch.tv/videos/2966044965",
+          "date": "2026-12-22",
+          "views": 344024
+        },
+        {
+          "title": "🗽MONDAY NEWSDAY🗽ISRL PROTESTS🗽AMFEST-CHUDFEST DRAMA🗽JD VANCE GOT BOOED🗽NEW HBOMBER?!🗽HOLIDAY HASSY🗽",
+          "url": "https://www.twitch.tv/videos/2965149624",
+          "date": "2026-12-21",
+          "views": 399711
+        },
+        {
+          "title": "ISRL ON FIRE🗽SUNDAY FUNDAY🗽AMFEST-CHUDFEST🗽SNL SUNDAY🗽HBOMBER?!🗽FROGAN ETHAN KLEIN LEGAL FEES FUNDRAISER🗽TELL-ALL",
+          "url": "https://www.twitch.tv/videos/2964270565",
+          "date": "2026-12-20",
+          "views": 395929
+        },
+        {
+          "title": "🗽LUIGI DECISION🗽AMFEST-CHUDFEST🗽HOGWATCH EPSTEIN🗽ISRAELI HONEYPOT?🗽HOLIDAY HASSY 🗽",
+          "url": "https://www.twitch.tv/videos/2963307948",
+          "date": "2026-12-19",
+          "views": 347609
+        }
+      ]
+    },
+    {
+      "id": "mizkif",
+      "plat": "twitch",
+      "name": "Mizkif",
+      "handle": "mizkif",
+      "game": "",
+      "color": "#9146ff",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b0601ac-1ec9-4d63-89a4-f8d3d14e6e78-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/mizkif",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": []
+    },
+    {
+      "id": "sodapoppin",
+      "plat": "twitch",
+      "name": "sodapoppin",
+      "handle": "sodapoppin",
+      "game": "",
+      "color": "#22c55e",
+      "img": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc7b15b2-e400-4e74-8c8b-2ad3725e5770-profile_image-300x300.png",
+      "url": "https://www.twitch.tv/sodapoppin",
+      "followers": null,
+      "totalViews": null,
+      "videoCount": null,
+      "live": false,
+      "liveTitle": "",
+      "latest": [
+        {
+          "title": "Merry chrystmas DMT SOLO runs balance druid tryna make money anything but ZF please  | !merch !podcast !gamersupps !starforge !youtube",
+          "url": "https://www.twitch.tv/videos/2966893806",
+          "date": "2026-12-23",
+          "views": 334711
+        },
+        {
+          "title": "live a bit early, maybe we kill secret boss. Lvling paladin, maybe some DMN runs as feral | !merch !podcast !gamersupps !starforge !youtube",
+          "url": "https://www.twitch.tv/videos/2965036424",
+          "date": "2026-12-21",
+          "views": 267554
+        },
+        {
+          "title": "vow of never complaining ever again game is perfect | !merch !podcast !gamersupps !starforge !youtube",
+          "url": "https://www.twitch.tv/videos/2964242244",
+          "date": "2026-12-20",
+          "views": 304569
+        },
+        {
+          "title": "Optimizing the fun out of leveling an alt, raid logging, pvp a joke | !merch !podcast !gamersupps !starforge !youtube",
+          "url": "https://www.twitch.tv/videos/2963243606",
+          "date": "2026-12-19",
+          "views": 253993
+        },
+        {
+          "title": "Optimizing the fun out of leveling an alt, raid logging, pvp a joke | !merch !podcast !gamersupps !starforge !youtube",
+          "url": "https://www.twitch.tv/videos/2962290880",
+          "date": "2026-12-18",
+          "views": 258528
+        }
+      ]
+    }
+  ]
+}
